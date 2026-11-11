@@ -1,9 +1,9 @@
 cask "jfsecure" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.8.1"
-  sha256 arm:   "29d98a1e12b467b59f1ebe9c5264223fa02cac18ba0dd990661b1c576f370153",
-         intel: "1afcca3fd2d83d58576460a7ccb9977458716343f65e4c4e26e01df86c037a4d"
+  version "2.9.0"
+  sha256 arm:   "a31c9c8816279f3e382c082e2ed08cd62cd403ccecee63e1ed6e674644ddee4d",
+         intel: "70ad7328543b0b6712f38b3217aee117bc3163985068c8be5557674f08a78291"
 
   url "https://secure.jfolio.org/api/updates/download/#{version}/mac-#{arch}?src=brew"
   name "JFSecure"
